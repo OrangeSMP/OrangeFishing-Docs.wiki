@@ -15,6 +15,6 @@
 - [Community Guardians](Community-Guardians)
 - [Seasonal Effects](Seasonal-Effects)
 - [Biome Disruption](Biome-Disruption)
-- [Coin Exchange](Coin-Exchange)
+- [Doubloon Exchange](Coin-Exchange)
 - [Trading Post](Trading-Post)
 - [Commands and Help](Commands-and-Help)
